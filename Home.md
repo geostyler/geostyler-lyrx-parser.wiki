@@ -7,4 +7,5 @@ Welcome to the geostyler-lyrx-parser wiki!
 ## lyrx to Geostyler
 
 - dasharray are now array, and not anymore strings
-- wellKnownName with zero values are reprensented like that `0` and not anymore like that `0.0`
+- wellKnownName with zero values are represented like that `0` and not anymore like that `0.0`
+- graphicFillMargin can have rounding differences, like `[118, 44, -109, -36]` can be `[118, 45, -109, -35]` 
